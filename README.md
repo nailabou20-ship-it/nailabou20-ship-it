@@ -44,5 +44,5 @@ Focused on transforming raw datasets into structured databases, validated data p
 ---
 
 ### 📫 Connect With Me
-- **LinkedIn:** [Add your LinkedIn URL here]
-- **Email:** [Add your email here]
+- **LinkedIn:** (https://dz.linkedin.com/in/neila-boumahdi-bb406a300)
+- **Email:** nailabou20@gmail.com
