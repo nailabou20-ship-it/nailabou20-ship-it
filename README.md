@@ -1,4 +1,4 @@
-### Hi there, I'm Naila Boumehdi 👋
+### Hi there, I'm Boumahdi Neila 👋
 
 **Data Management & Business Intelligence Student (ESGEN)**  
 Focused on transforming raw datasets into structured databases, validated data pipelines, and actionable executive dashboards.
